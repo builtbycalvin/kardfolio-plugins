@@ -7,6 +7,7 @@
     "url": "https://kardfolio.app"
   },
   "homepage": "https://kardfolio.app",
+  "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://kardfolio.app/support",
   "privacyPolicyUrl": "https://kardfolio.app/privacy",
