@@ -11,11 +11,11 @@ You need a kardfolio account with Pro.
 - "Which of my cards is best for groceries?"
 - "Log $20 of my dining credit for today."
 
-With read and write access, Claude can also log benefit use, and add or edit cards. It can't make purchases, redeem benefits or delete cards.
+If you allow changes, Claude can also log benefit use, and add or edit cards. It can't make purchases, redeem benefits or delete cards.
 
 ## Connect
 
-The plugin connects to `https://api.kardfolio.app/mcp`. When Claude asks, sign in to kardfolio in your browser and choose **Read only** or **Read and write**.
+The plugin connects to `https://api.kardfolio.app/mcp`. When Claude asks, sign in to kardfolio in your browser and check what Claude can see and change. **Can make changes** starts on. Turn it off for read-only access, then choose **Connect**.
 
 To disconnect, open **Settings**, then **Connections** in kardfolio.
 
