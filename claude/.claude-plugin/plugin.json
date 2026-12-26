@@ -1,9 +1,10 @@
 {
   "name": "kardfolio",
+  "displayName": "kardfolio",
   "version": "0.1.0",
   "description": "Track benefits, compare rewards and manage the cards saved in your kardfolio account.",
   "author": {
-    "name": "Marcbex LLC",
+    "name": "Marcbex",
     "url": "https://kardfolio.app"
   },
   "homepage": "https://kardfolio.app",
