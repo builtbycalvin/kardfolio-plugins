@@ -21,11 +21,11 @@ The plugin connects to `https://api.kardfolio.app/mcp`. When Claude asks, sign i
 
 If you connected before kardfolio added offers and awards, connect again and approve the new access.
 
-To disconnect, open **Settings**, then **Connections** in kardfolio.
+To disconnect, open kardfolio on the web and go to **Settings**, then **Connections**.
 
 ## Your data
 
-Claude receives the card, benefit, offer and award details it asks for, such as nicknames, last digits, dates, and the use and spending you logged. It doesn't receive the notes you save on offers and awards. See the [privacy policy](https://kardfolio.app/privacy) and [terms](https://kardfolio.app/tos).
+Claude receives the card, benefit, offer and award details it asks for, such as profile names, card nicknames, last digits, dates, and the use and spending you logged. It doesn't receive the notes you save on offers and awards. See the [privacy policy](https://kardfolio.app/privacy) and [terms](https://kardfolio.app/tos).
 
 ## Help
 
